@@ -1,0 +1,6 @@
+{
+  "name": "Parking y Locales",
+  "description": "Sistema de Gestión de Parking y Locales con base de datos local y exportador de datos a Excel/CSV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

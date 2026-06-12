@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Center visual representation. Safe zone is 66dp centered. -->
+    <!-- Centered at (54,54) -->
+    <!-- Building/Home Silhouette & Key Graphic -->
+    <path
+        android:fillColor="#81D4FA"
+        android:pathData="M54,28 L30,48 L38,48 L38,70 L48,70 L48,58 L60,58 L60,70 L70,70 L70,48 L78,48 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,34 C43,34 34,43 34,54 C34,65 43,74 54,74 C65,74 74,65 74,54 C74,43 65,34 54,34 Z M52,66 L46,66 L46,42 L56,42 C60,42 62,44 62,48 C62,52 60,54 56,54 L52,54 Z M52,50 L56,50 C57.5,50 58,49.5 58,48 C58,46.5 57.5,46 56,46 L52,46 Z" />
+</vector>
